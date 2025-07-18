@@ -80,15 +80,21 @@ AI시대의 개발자는 곧 훌륭한 프롬프트 설계자가 되어야 할 �
 >> AI는 요청에 따라 함수를 구현한다.   
 예시 출력으로 print_string_lengths라는 함수를 정의하고,   
 리스트를 순회하며 각 원소의 길이를 출력하는 파이썬 코드를 반환했다.
+
 >> ```
->> \# 출력
+>> # 출력
 >> def print_string_lengths(str_list):
 >>     """주어진 문자열 리스트의 각 문자열 길이를 출력한다."""
 >>     for s in str_list:
 >>         print(len(s))
+>> ```   
+
+>> ```
 >> \# 사용 예시
 >> example = ["apple", "banana", "cherry"]
->> print_string_lengths(example)
+>> print_string_lengths(example)   
+>> ```
+
 >> \# 출력:
 >> \# 5
 >> \# 6
