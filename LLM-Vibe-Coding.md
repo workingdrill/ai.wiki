@@ -242,8 +242,7 @@ AI시대의 개발자는 곧 훌륭한 프롬프트 설계자가 되어야 할 �
 >>>      다만 최종 판단은 개발자가 해야 한다는 점을 잊지 말자.
    
    
-## 4. 바이브 코딩을 돕는 AI 도구
-### : Cursor, Copilot Agent, Claude Code, OpenAI Codex CLI
+## 4. 바이브 코딩을 돕는 AI 도구 ### : Cursor, Copilot Agent, Claude Code, OpenAI Codex CLI
 > - 섹션 3에서 우리는 AI를 활용한 디버깅 및 코드 리뷰에 대해 살펴보았다.   
 > 이제는 실제 개발 워크플로우에서 자주 활용되는 세 가지 AI 코딩 도구인   
 > Cursor, Claude의 코드 기능(Claude Code), OpenAI Codex CLI 에이전트를 소개하고자 한다.   
