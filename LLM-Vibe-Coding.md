@@ -1,5 +1,3 @@
-# LLM Vibe Coding
-
 ## 1. 바이브 코딩과 AI 에이전트
 > - 안드레이 카파시([Andrej Karpathy)](https://karpathy.ai/) 가 
 2025년 초 『바이브 코딩(Vibe Coding)』이라는 용어를 도입하며 
