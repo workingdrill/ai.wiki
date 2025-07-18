@@ -225,15 +225,15 @@ AI는 코드의 동작을 분석하여 자연어로 해설해준다.
 >> 예를 들어, max라는 변수명이 파이썬 내장함수를 가리는 문제와, 
 >> 함수가 값을 반환하지 않는 버그를 알아내어 고친 코드를 반환했다.
 >> ```
-# 출력 (수정된 코드와 설명)
-def find_max(arr):
-    max_val = arr[0]  # 'max_val'로 변수명 변경하여 내장함수 shadowing 피함
-    for num in arr:
-        if num > max_val:
-            max_val = num
-    return max_val  # 최대값 반환
-# 설명: 함수가 최댓값을 계산한 후 반환하도록 수정했다.
-# 또한 'max' 내장 함수를 가리지 않도록 변수명을 변경했다.
+>> # 출력 (수정된 코드와 설명)
+>> def find_max(arr):
+>>     max_val = arr[0]  # 'max_val'로 변수명 변경하여 내장함수 shadowing 피함
+>>     for num in arr:
+>>         if num > max_val:
+>>             max_val = num
+>>     return max_val  # 최대값 반환
+>> # 설명: 함수가 최댓값을 계산한 후 반환하도록 수정했다.
+>> # 또한 'max' 내장 함수를 가리지 않도록 변수명을 변경했다.
 >> ```
 > - 실무 팁
 >>    - 오류 메시지가 있다면 프롬프트에 함께 포함한다.   
